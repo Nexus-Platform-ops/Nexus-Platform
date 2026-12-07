@@ -1,0 +1,56 @@
+# Secrets and credentials — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+id_rsa*
+id_ed25519*
+*.ppk
+service-account*.json
+credentials*.json
+**/secrets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Archives and scratch
+docs.zip
+*.zip
+*.7z
+*.tar.gz
+*.log
+tmp/
+
+# Go
+/backend/bin/
+/backend/dist/
+*.test
+coverage.out
+
+# Flutter / Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
+android/.gradle/
+android/local.properties
+ios/Pods/
+ios/Flutter/ephemeral/
+
+# Node (repository tooling only)
+node_modules/

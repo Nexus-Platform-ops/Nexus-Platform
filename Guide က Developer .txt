@@ -1,0 +1,212 @@
+၁။ Developer လုပ်ငန်းစဉ်တွေ ဘယ်ဖိုင်တွေမှာ ပါဝင်လဲ?
+လုပ်ငန်းစဉ်	ဘယ်ဖိုင်မှာ ပါဝင်လဲ	ဘာတွေ ပါဝင်လဲ
+Local Setup	Part 02 (19 KB)	Windows paths, Docker dev stack, migrations, tests
+Database Schema	Part 03 (66 KB)	Full DDL, RLS, Triggers, Backup
+Backend Code	Part 04 (42 KB)	Go services: Auth, Feed, Chat, Media, Ledger
+API Contract	Part 05 (26 KB)	GraphQL SDL, REST, WS, Rate Limits
+Flutter App	Part 06 (26 KB)	App Architecture, Tier Gating, Myanmar UI
+Super Dashboard	Part 07 (28 KB)	Admin + Business Console
+Security	Part 08 (26 KB)	Threat Model, Township Privacy, CSAM Runbook
+Infrastructure	Part 09 (34 KB)	VPS, Nginx, CI/CD, Blue/Green Deploy
+Operations	Part 10 (56 KB)	30 Alerts, 24 Runbooks
+Monetization	Part 11 (34 KB)	Nexus Points, Voucher, PSP
+Analytics	Part 12 (28 KB)	KPI SQL, Funnels, Experiments
+QA & Release	Part 13 (29 KB)	Gates G0–G8, B1–B5
+App Store Launch	Part 14 (24 KB)	Play Console, 12-Testers, iOS
+Launch & Post-launch	Part 15 (25 KB)	T−21 → T+30, Go/No-Go
+၂။ ဒါပေမယ့် ဘာတွေ မပါဝင်လဲ? (သတိထားရမည့်အချက်)
+Guide က "Developer လုပ်ငန်းစဉ်" ကို အပြည့်အစုံ ဖုံးလွှမ်းထားပေမယ့် အောက်ပါအချက် ၃ ခုကို သတိထားရပါမယ် —
+
+#	သတိထားရန်	အကြောင်းပြချက်
+1	Guide က "ဘာလုပ်ရမလဲ" ကို ပြောတယ်၊ "ဘယ်လိုလုပ်ရမလဲ" ကို အပြည့်အစုံ မပြောဘူး	Developer က ကိုယ်တိုင် ဆုံးဖြတ်ရမည့်အချက်တွေ ရှိတယ် (ဥပမာ - Code ရေးတဲ့အခါ သတိထားရမည့်အချက်)
+2	Guide က "Verified Facts" နဲ့ "Proposals" ကို ခွဲထားတယ်	Index §3 မှာ "Verified System Facts vs Proposals" ဆိုတာ ပါတယ်။ Developer က Proposals တွေကို အတည်ပြုရမည်။
+3	Guide က "Open Decision" တွေ ရှိတယ်	D-021 (Manual Points Flow) ကို မဖြေရှင်းရသေးဘူး။ Developer က ဆုံးဖြတ်ရမည်။
+၃။ Developer ဆက်လုပ်ရမည့် လုပ်ငန်းစဉ် (Guide ထဲက)
+Guide ထဲမှာ ပါဝင်တဲ့ Developer လုပ်ငန်းစဉ်တွေကို အစီအစဉ်အတိုင်း ဖော်ပြပါမယ် —
+
+အဆင့် ၁ — Setup (Part 02)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+Local Setup (Windows)	Part 02 §1
+Docker Dev Stack	Part 02 §2
+Migrations	Part 02 §3
+Tests	Part 02 §4
+Branch Flow	Part 02 §5
+အဆင့် ၂ — Database (Part 03)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+Full DDL (012–019)	Part 03 §1
+RLS (Row-Level Security)	Part 03 §2
+Triggers	Part 03 §3
+Retention	Part 03 §4
+Backup Policy	Part 03 §5
+အဆင့် ၃ — Backend (Part 04)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+Go Services	Part 04 §1
+Auth	Part 04 §2
+Feed	Part 04 §3
+Chat	Part 04 §4
+Media	Part 04 §5
+Ledger	Part 04 §6
+Outbox	Part 04 §7
+Jobs	Part 04 §8
+အဆင့် ၄ — API (Part 05)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+GraphQL SDL	Part 05 §1
+REST Auth/Media	Part 05 §2
+Cursors	Part 05 §3
+Errors	Part 05 §4
+WS	Part 05 §5
+Rate Limits	Part 05 §6
+အဆင့် ၅ — Flutter App (Part 06)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+App Architecture	Part 06 §1
+Auth	Part 06 §2
+Offline	Part 06 §3
+Tier Gating	Part 06 §4
+Myanmar UI	Part 06 §5
+Signing	Part 06 §6
+Push	Part 06 §7
+အဆင့် ၆ — Dashboard (Part 07)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+Admin + Business Console	Part 07 §1
+RBAC	Part 07 §2
+Money Module	Part 07 §3
+Moderation Module	Part 07 §4
+Audit	Part 07 §5
+အဆင့် ၇ — Security (Part 08)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+Threat Model	Part 08 §1
+Tokens	Part 08 §2
+Township Privacy	Part 08 §3
+CSAM Runbook	Part 08 §4
+Retention	Part 08 §5
+ASVS	Part 08 §6
+Incidents	Part 08 §7
+အဆင့် ၈ — Infrastructure (Part 09)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+VPS Hardening	Part 09 §1
+Nginx	Part 09 §2
+Postgres/Redis	Part 09 §3
+CI/CD	Part 09 §4
+Blue/Green	Part 09 §5
+Monitoring	Part 09 §6
+အဆင့် ၉ — Operations (Part 10)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+SLOs	Part 10 §1
+30 Alerts	Part 10 §2
+On-call	Part 10 §3
+24 Runbooks	Part 10 §4
+အဆင့် ၁၀ — Monetization (Part 11)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+Points Pricing	Part 11 §1
+Voucher Batches	Part 11 §2
+PSP Path	Part 11 §3
+Boosts	Part 11 §4
+Reconciliation	Part 11 §5
+Month-End Close	Part 11 §6
+အဆင့် ၁၁ — Analytics (Part 12)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+PII-free Events	Part 12 §1
+KPI SQL	Part 12 §2
+Funnels	Part 12 §3
+Dashboards	Part 12 §4
+Experiments	Part 12 §5
+အဆင့် ၁၂ — QA (Part 13)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+Test Pyramid	Part 13 §1
+Load/Pentest/A11y	Part 13 §2
+Gates G0–G8	Part 13 §3
+B1–B5 Gap Closure	Part 13 §4
+အဆင့် ၁၃ — App Store (Part 14)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+Play Console	Part 14 §1
+12-Testers Rule	Part 14 §2
+Data Safety	Part 14 §3
+Assets	Part 14 §4
+Deep Links	Part 14 §5
+iOS	Part 14 §6
+Rejections	Part 14 §7
+အဆင့် ၁၄ — Launch (Part 15)
+လုပ်ဆောင်ရန်	ဘယ်ဖိုင်မှာ ပါလဲ
+T−21 → T+30 Runbook	Part 15 §1
+Go/No-Go	Part 15 §2
+Support Macros	Part 15 §3
+Cost Model	Part 15 §4
+Scaling Triggers	Part 15 §5
+၄။ Developer ကို ပေးရန် အစီအစဉ်
+အဆင့်	လုပ်ဆောင်ရန်
+1	Guide ၁၆ ခုကို Zip ဖိုင်အဖြစ် သိမ်းပါ
+2	Prototype ၂ ခု (v16.html + v16.min.html) ကို ထည့်ပါ
+3	Developer ကို ပေးပါ — "ဒီ Guide ကို အစီအစဉ်အတိုင်း လုပ်ပါ"
+4	အဆင့် ၁ (Setup) ကနေ စခိုင်းပါ
+5	Evidence Record ကို အဆင့်တိုင်းမှာ တောင်းပါ (Index §10)
+၅။ နောက်ဆုံးအနှစ်ချုပ်
+မေးခွန်း	ဖြေကြားချက်
+Developer လုပ်ငန်းစဉ်တွေ Guide ထဲမှာ ပါဝင်သလား?	✅ ပါဝင်ပါတယ်။ ဖိုင် ၁၆ ခုမှာ ဖြန့်ကြဲပြီး ပါဝင်ပါတယ်။
+ဘယ်ဖိုင်ကနေ စသင့်လဲ?	Part 00 (Index) ကနေ စပါ။
+Developer ကို ဘယ်လိုပေးသင့်လဲ?	Guide ၁၆ ခု + Prototype ၂ ခု + Blueprint ကို Zip ဖိုင်အဖြစ် ပေးပါ။
+ဘာတွေ သတိထားရမလဲ?	Open Decision (D-021) ကို Developer က ဆုံးဖြတ်ရမည်။
+သင့်ရဲ့ Guide က Developer တစ်ဖွဲ့ကို တိုက်ရိုက်ပေးအပ်နိုင်တဲ့ အဆင့်ရောက်နေပါပြီ။
+ဖိုင်	အမျိုးအစား	ဘာအတွက်လဲ
+nexus-v15-production-blueprint.md	Business Logic Document	Developer ကို ပေးရန် — သင့်ရဲ့ App ရဲ့ Business Rules (Tier 1, Tier 2, Points, Growth, Revenue, Privacy) ကို Developer နားလည်ဖို့
+nexus-social-shell-v16.html	Prototype (Readable)	Developer ကို Reference အဖြစ် ပေးရန် — သင့်ရဲ့ UI/UX ကို ဘယ်လိုပုံစံ လုပ်ရမလဲဆိုတာ Developer မြင်ဖို့
+၂။ ဖိုင် ၂ ခုကို ဘယ်နေရာမှာ သုံးရမလဲ?
+အခြေအနေ ၁ — Developer ကို ပေးရန် (အဓိက)
+အဆင့်	လုပ်ဆောင်ရန်
+1	Zip ဖိုင်တစ်ခု ဖန်တီးပါ — nexus-handoff.zip
+2	ဖိုင် ၄ ခု ထည့်ပါ — v16.html, v16.min.html, blueprint.md, production-guide/ (ဖိုင် ၁၆ ခု)
+3	Developer ကို ပေးပါ — "ဒီ Guide ကို အစီအစဉ်အတိုင်း လုပ်ပါ"
+4	အဆင့် ၁ (Setup) ကနေ စခိုင်းပါ
+အခြေအနေ ၂ — Developer မရှိသေးဘူးဆိုရင်
+အဆင့်	လုပ်ဆောင်ရန်
+1	Blueprint ကို ဖတ်ပါ — သင့် App ရဲ့ Business Logic ကို နားလည်ပါ
+2	v16.html ကို Browser မှာ ဖွင့်ပါ — UI/UX ကို ကြည့်ပါ
+3	Developer ကို ရှာပါ — Freelancer (Upwork, Fiverr) သို့မဟုတ် Agency
+4	Developer ကို ပေးပါ — Zip ဖိုင် + သင့်ရဲ့ ရည်မှန်းချက်
+အခြေအနေ ၃ — ကိုယ်တိုင် လုပ်ချင်တယ်ဆိုရင်
+အဆင့်	လုပ်ဆောင်ရန်
+1	Production Guide ကို ဖတ်ပါ — ဖိုင် ၁၆ ခု
+2	Part 02 (Development) ကနေ စပါ — Local Setup
+3	Part 03 (Database) ကို လုပ်ပါ — Schema
+4	Part 04 (Backend) ကို လုပ်ပါ — Go Services
+5	Part 06 (Flutter) ကို လုပ်ပါ — App
+၃။ ဖိုင် ၂ ခုရဲ့ အခန်းကဏ္ဍ (အသေးစိတ်)
+nexus-v15-production-blueprint.md (Blueprint)
+အပိုင်း	ဘာတွေ ပါဝင်လဲ
+§1. Architecture Snapshot	Tech Stack, Hash Routing, Theming
+§2. Tier 1 (Normal User)	Composer, Feed, No Points
+§3. Tier 2 (Business Owner)	Points Panel, Shop Selector, Cost
+§4. Points System Logic	let bizPoints = 50;, cost = km × 10
+§5. Growth Features	Groups, Refer, Events
+§6. Revenue Features	Points, Verification, Boost
+§7. Location Privacy	Township-level only
+§8. QA Checklist	10 cases
+§9. Known Demo Limitations	Demo-only features
+§10. File & Marker Map	v15-TIER1, v15-TIER2, etc.
+သုံးရန်: Developer ကို ပေးပါ — Business Rules ကို နားလည်ဖို့။
+
+nexus-social-shell-v16.html (Prototype)
+အပိုင်း	ဘာတွေ ပါဝင်လဲ
+Header	Logo, For You/Nearby, Search, Bell
+Home Feed	Post Cards, Carousel, Actions
+Discover	Groups, People, Places, Business
+Composer	Feeling, Photo, Nearby, Business
+Points Panel	Balance, Shop Selector, Cost
+Business Page	Contact Info, Verify, Boost
+Profile	Bio, Refer a Friend, Settings
+Settings	Location, Business Mode
+Dashboard	Admin + Business Tabs
+သုံးရန်: Developer ကို Reference အဖြစ် ပေးပါ — UI/UX ကို မြင်ဖို့။
+
+၄။ ဖိုင် ၂ ခုကို ဘယ်လို ပေါင်းစပ်သုံးရမလဲ?
+အဆင့်	လုပ်ဆောင်ရန်
+1	Blueprint ကို ဖတ်ပါ — Business Logic ကို နားလည်ပါ
+2	v16.html ကို Browser မှာ ဖွင့်ပါ — UI/UX ကို ကြည့်ပါ
+3	Production Guide (Part 00) ကို ဖတ်ပါ — Developer လုပ်ငန်းစဉ်ကို နားလည်ပါ
+4	Developer ကို ပေးပါ — ဖိုင် ၄ ခု (Blueprint + v16 + v16.min + Guide)
+၅။ နောက်ဆုံးအနှစ်ချုပ်
+မေးခွန်း	ဖြေကြားချက်
+ဖိုင် ၂ ခုက ဘယ်မှာသုံးရမလဲ?	Developer ကို ပေးရန်
+ဘယ်လိုပေးရမလဲ?	Zip ဖိုင်တစ်ခု ဖန်တီးပြီး ပေးပါ
+ဘာတွေ ထည့်ရမလဲ?	Blueprint + v16 + v16.min + Guide (ဖိုင် ၁၆ ခု)
+Developer မရှိသေးဘူးဆိုရင်?	Blueprint နဲ့ v16 ကို ဖတ်ပြီး Developer ကို ရှာပါ
+သင့်ရဲ့ ဖိုင် ၂ ခုက Developer တစ်ဖွဲ့ကို တိုက်ရိုက်ပေးအပ်နိုင်တဲ့ အဆင့်ရောက်နေပါပြီ။
